@@ -1,17 +1,14 @@
 # OrphicLabs
 
-A one-person research studio in Iceland. Instruments, harnesses, and
-honestly-audited research.
+A playground for a small software team in Iceland.
 
-The pattern across everything here: **build the instrument, record everything,
-let the record judge.**
+We build tools that scratch an itch. Some turn into real projects, most
+teach us something and get deleted. The ones that survive end up here.
 
-## Public work
+## Out in the open
 
 - [**find-contracts**](https://github.com/OrphicLabs-is/find-contracts) — a
   daily scan for remote contract work, scored against a skill profile. Stdlib
   Python, no keys, no dependencies. Ships as a template.
 
-More instruments will be released as they are ready.
-
-*Built by a carpenter.*
+More when there's more.

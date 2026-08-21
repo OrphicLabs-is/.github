@@ -1,6 +1,6 @@
 # OrphicLabs
 
-A playground for a small software team in Iceland.
+A playground for a small software outfit in Iceland.
 
 We build tools that scratch an itch. Some turn into real projects, most
 teach us something and get deleted. The ones that survive end up here.
